@@ -1,50 +1,64 @@
 # Abdulrahman Sultan
 
-![Abdulrahman's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abdlfc11&theme=react-dark)
 
-Developer focused on geospatial systems, routing algorithms, and practical software design. Creator of Crestr, an open-source hiking route planner built with accuracy, performance, and simplicity in mind.
+## Summary
+
+Developer focused on **geospatial systems, routing algorithms, and backend engineering**.
+
+I'm currently building **[Crestr](https://github.com/abdlfc11/Crestr-Hiking-App)**, an open-source hiking route planner that I personally use, built around custom geospatial routing, graph algorithms, and elevation data.
+
+## Stats Overview
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=abdlfc11&theme=radial&hide_border=true)
 
 ## About Me
-- Based in Manchester, United Kingdom  
-- Incoming Computer Science student at the University of Manchester  
-- Interested in geospatial computation, elevation-aware routing, and efficient data structures  
-- Photography enthusiast (urban, hiking, long exposure, refraction)
 
-## Skills
+- Based in Manchester, United Kingdom
+- Computer Science student at the **University of Manchester**
+- Interested in geospatial computation, graph algorithms, backend systems, and efficient data structures
+- Currently developing my computer science fundamentals alongside practical software engineering
+- Interested in hiking and photography
 
-### Languages and Frameworks
+## Technologies
+
+### Languages & Frameworks
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### Geospatial and Algorithms
-![A* Pathfinding](https://img.shields.io/badge/A*%20Pathfinding-4B8BBE?style=for-the-badge&logo=openai&logoColor=white)
-![KD--Tree](https://img.shields.io/badge/KD--Tree-306998?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
-![GPX](https://img.shields.io/badge/GPX%20Data-555555?style=for-the-badge&logo=location-arrow&logoColor=white)
-![GeoJSON](https://img.shields.io/badge/GeoJSON-000000?style=for-the-badge&logo=geojson&logoColor=white)
+### Geospatial & Data
 
-### Tools and Platforms
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+`OpenLayers` · `GeoPandas` · `NetworkX` · `Shapely`
+
+### Tools & Infrastructure
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## Crestr: Hiking Route Planner
-Crestr is an open-source hiking route planner designed for reliability and precision.  
-Key features include:
-- Elevation-aware routing  
-- Custom A* implementation  
-- KDTree-based spatial indexing  
-- GPX and GeoJSON export  
-- Light and dark mode UI  
-- Designed to run on local hardware (Raspberry Pi 5 + Docker)
+## Crestr
 
-Repository: [Crestr-Hiking-App](https://github.com/abdlfc11/Crestr-Hiking-App)
+**[Crestr](https://github.com/abdlfc11/Crestr-Hiking-App)** is an open-source hiking route planner built around a custom geospatial routing pipeline.
 
-## Projects and Work
-- Crestr: OSS to plan, save and export/import routes without subscriptions
+Rather than relying entirely on third-party routing services, Crestr processes geographic data and performs its own route computation.
+
+### Engineering
+
+- Implements **A\*** pathfinding over a large geographic graph
+- Uses **KD-tree spatial indexing** to efficiently map geographic coordinates onto the routing graph
+- Processes geospatial datasets using **GeoPandas, NetworkX, and Shapely**
+- Integrates elevation data into route generation and analysis
+- Supports **GPX and GeoJSON** route import and export
+- Uses **PostgreSQL** for persistent application data
+- Containerised with **Docker** and deployed as a full-stack web application
+
+[View the Crestr repository →](https://github.com/abdlfc11/Crestr-Hiking-App)
+
+[Try it out here →](https://app.crestr.co.uk)
